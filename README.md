@@ -6,7 +6,11 @@ I’m a junior quant developer based in Delhi. I use Python to work with market 
 
 I’m particularly interested in statistical arbitrage, financial time series, and how to tell whether a signal holds up out of sample.
 
+## Tools I use
 
+- **Research:** Python, pandas, NumPy, statsmodels, scikit-learn
+- **Data and visualization:** SQL, Excel, Matplotlib, Plotly
+- 
 ## 🌐 Socials:
 [LinkedIn](https://www.linkedin.com/in/shivendra-pratap-singh-894b0a223/)
 
