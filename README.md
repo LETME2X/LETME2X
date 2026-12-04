@@ -2,19 +2,21 @@
 
 # Shivendra Pratap Singh
 
-I’m a junior quant developer based in Delhi. I use Python to work with market data, test trading signals, and build backtests. I studied Electronics and Communication Engineering at NSUT, with a specialization in Artificial Intelligence and Machine Learning.
+I'm a junior quant developer in Delhi. I use Python to work with market data, test trading signals, and build backtests. I studied Electronics and Communication Engineering at NSUT, with a specialization in Artificial Intelligence and Machine Learning.
 
-I’m particularly interested in statistical arbitrage, financial time series, and how to tell whether a signal holds up out of sample.
+## What I work on
 
-## Tools I use
+- Statistical arbitrage: equity pairs, cointegration, and mean-reversion signals
+- Financial time series: Kalman filtering and out-of-sample signal testing
 
-- **Research:** Python, pandas, NumPy, statsmodels, scikit-learn
-- **Data and visualization:** SQL, Excel, Matplotlib, Plotly
-- 
-## 🌐 Socials:
+## Tech stack
+
+- **Languages:** Python, SQL, C++
+- **Quant research and ML:** pandas, NumPy, SciPy, statsmodels, scikit-learn, PyTorch
+- **Data and visualization:** PostgreSQL, Excel, Matplotlib, Plotly
+- **Engineering:** Git, Docker, FastAPI
+
 [LinkedIn](https://www.linkedin.com/in/shivendra-pratap-singh-894b0a223/)
-
-
 
 
 # 💻 Tech Stack:
